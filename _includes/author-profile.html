@@ -37,6 +37,17 @@
         <li><a href="mailto:{{ author.email }}"><i class="fas fa-fw fa-envelope icon-pad-right" aria-hidden="true"></i>{{ site.data.ui-text[site.locale].email_label | default: "Email" }}</a></li>
       {% endif %}
 
+      <!-- Personal pages -->
+      {% if author.publications %}
+        <li><a href="{{ author.publications }}"><i class="fas fa-fw fa-book icon-pad-right" aria-hidden="true"></i>Publications</a></li>
+      {% endif %}
+      {% if author.blog %}
+        <li><a href="{{ author.blog }}"><i class="fas fa-fw fa-pen-fancy icon-pad-right" aria-hidden="true"></i>Blog Posts</a></li>
+      {% endif %}
+      {% if author.cv %}
+        <li><a href="{{ author.cv }}"><i class="fas fa-fw fa-file-pdf icon-pad-right" aria-hidden="true"></i>CV</a></li>
+      {% endif %}
+
       <!-- Font Awesome and Academicons icons / Academic websites -->
       {% if author.academia %}
         <li><a href="{{ author.academia }}"><i class="ai ai-academia ai-fw icon-pad-right" aria-hidden="true"></i>Academia</a></li>
